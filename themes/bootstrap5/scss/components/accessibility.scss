@@ -40,6 +40,14 @@ $focus-ring-box-shadow-dark: 0 0 $focus-ring-blur $focus-ring-width $focus-ring-
   .navbar-toggler:focus {
     box-shadow: $focus-ring-box-shadow-dark;
   }
+  // Keep the meaning of the validation states, which the rules above would override.
+  @each $state in (valid, invalid) {
+    .form-control.is-#{$state}:focus,
+    .form-select.is-#{$state}:focus,
+    .form-check-input.is-#{$state}:focus {
+      box-shadow: 0 0 $focus-ring-blur $focus-ring-width var(--#{$prefix}form-#{$state}-border-color);
+    }
+  }
 }
 
 /* AAA Color Contrasts */

@@ -161,6 +161,12 @@ h3.popover-header {
 .btn.disabled:active,
 .btn.disabled:focus,
 .btn.disabled:hover { color: #000; }
+@include color-mode(dark, true) {
+  // Black text is unreadable on the dark default button.
+  .btn.disabled:active,
+  .btn.disabled:focus,
+  .btn.disabled:hover { color: var(--#{$prefix}btn-disabled-color); }
+}
 .list-unstyled {
   margin: 0;
   padding-right: 0;

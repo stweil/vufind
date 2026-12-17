@@ -228,6 +228,9 @@
     color: $near-white;
     background-color: #37474f;
   }
+  .active-filters .dropdown .filters-term {
+    color: var(--bs-body-color);
+  }
   .active-filters .search-filter-remove {
     color: $silver;
   }
